@@ -6,6 +6,8 @@ Hermes Finance Skills is a portfolio project about a hard problem in AI-assisted
 
 The pack combines deterministic financial-modeling skills with evidence-backed research drafts. It produces either a signed handoff or a concise kill memo, persists the supporting artifacts locally, and records outcomes for later calibration. It is designed to run standalone or behind a host such as Hermes without hard-coupling the analysis logic to that host.
 
+Case study: [dinomeschini.com/projects/finance-skills-hermes](https://dinomeschini.com/projects/finance-skills-hermes/) ([español](https://dinomeschini.com/es/projects/finance-skills-hermes/)).
+
 > **Not investment advice.** This project is decision support for a designated reviewer. It does not execute trades or make position-sizing decisions.
 
 ## Why this project is interesting
